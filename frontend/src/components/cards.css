@@ -1,0 +1,165 @@
+.card {
+    margin: 20px;
+  padding: 70px;
+  border-radius: 50px;
+  background: lightblue;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.card.light {
+  background: white;
+  color: black;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card.dark {
+  background: #222;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+.form {
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgb(143, 54, 232);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: #090909;
+}
+
+.form p {
+  margin: 12px 0;
+  color: #1a1a1a;
+}
+
+.form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #0056b3;
+}
+/* Style for the circle shape and transition effect */
+.circle1 {
+  width: 70px;
+  height: 70px;
+  border-radius: 100%; /* Makes the div a perfect circle */
+  border: 4px solid #333; /* Dark border outline */
+  margin: 20px 0; /* Adds spacing above and below the circle */
+  background-color: red;
+  
+  /* Smooth color fade animation whenever the state updates */
+  transition: background-color 0.4s ease; 
+  
+  /* Drop shadow to give it a realistic light glow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+.circle2 {
+  width: 70px;
+  height: 70px;
+  border-radius: 100%; /* Makes the div a perfect circle */
+  border: 4px solid #333; /* Dark border outline */
+  margin: 20px 0; /* Adds spacing above and below the circle */
+  background-color: rgb(197, 235, 7);
+  
+  /* Smooth color fade animation whenever the state updates */
+  transition: background-color 0.4s ease; 
+  
+  /* Drop shadow to give it a realistic light glow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+.circle3 {
+  width: 70px;
+  height: 70px;
+  border-radius: 100%; /* Makes the div a perfect circle */
+  border: 4px solid #333; /* Dark border outline */
+  margin: 20px 0; /* Adds spacing above and below the circle */
+  background-color: rgb(7, 227, 55);
+  
+  /* Smooth color fade animation whenever the state updates */
+  transition: background-color 0.4s ease; 
+  
+  /* Drop shadow to give it a realistic light glow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+.row{
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+
+}
+.circle5{
+  width: 70px;
+  height: 70px;
+  border-radius: 100%; /* Makes the div a perfect circle */
+  border: 4px solid #333; /* Dark border outline */
+  margin: 20px 0; /* Adds spacing above and below the circle */
+  background-color: rgb(222, 245, 138);
+  
+  /* Smooth color fade animation whenever the state updates */
+  transition: background-color 0.4s ease; 
+  
+  /* Drop shadow to give it a realistic light glow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+.circle4 {
+  width: 70px;
+  height: 70px;
+  border-radius: 100%; /* Makes the div a perfect circle */
+  border: 4px solid #333; /* Dark border outline */
+  margin: 20px 0; /* Adds spacing above and below the circle */
+  background-color: rgb(156, 221, 162);
+  
+  /* Smooth color fade animation whenever the state updates */
+  transition: background-color 0.4s ease; 
+  
+  /* Drop shadow to give it a realistic light glow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+.circle6 {
+  width: 70px;
+  height: 70px;
+  border-radius: 100%; /* Makes the div a perfect circle */
+  border: 4px solid #333; /* Dark border outline */
+  margin: 20px 0; /* Adds spacing above and below the circle */
+  background-color: rgb(221, 156, 156);
+  
+  /* Smooth color fade animation whenever the state updates */
+  transition: background-color 0.4s ease; 
+  
+  /* Drop shadow to give it a realistic light glow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+

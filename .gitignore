@@ -1,5 +1,14 @@
 node_modules/
+dist/
+dist-ssr/
 .env
 .env.*
 !.env.example
 uploads/
+logs/
+*.log
+*.local
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
