@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import ThemeToggle from "./ThemeToggle";
+import { API_URL } from "./api";
 import "./Apifetch.css";
 
 const formatPrice = (value) => {
@@ -73,7 +74,7 @@ const Apifetch = () => {
   useEffect(() => {
     let cancelled = false;
 
-    let url = `http://localhost:5001/api/products/?search=${encodeURIComponent(search)}&page=${page}&limit=${limit}`;
+    let url = `${API_URL}/api/products/?search=${encodeURIComponent(search)}&page=${page}&limit=${limit}`;
 
     // Add category only when a category is selected
     if (selectedCategory !== "all") {
@@ -106,7 +107,7 @@ const Apifetch = () => {
   // FETCH CATEGORIES
   // =====================================
   useEffect(() => {
-    fetch("http://localhost:5001/api/categories/")
+    fetch(`${API_URL}/api/categories/`)
       .then((res) => res.json())
       .then((data) => {
         setCategories(data.categories || []);

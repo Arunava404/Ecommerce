@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
+import { API_URL } from "./api";
 import "./Apifetch.css";
 import "./Cart.css";
 
@@ -25,7 +26,7 @@ const Cart = () => {
         console.log("Product ID:", productId);
 
         const response = await fetch(
-          "http://localhost:5001/api/cart/add",
+          `${API_URL}/api/cart/add`,
           {
             method: "POST",
             headers: {

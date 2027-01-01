@@ -2,6 +2,7 @@ import React from 'react'
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import ThemeToggle from "./ThemeToggle";
+import { API_URL } from "./api";
 import "./Apifetch.css";
 
 
@@ -22,7 +23,7 @@ const Edit = () => {
   // Get categories
   useEffect(() => {
 
-    fetch("http://localhost:5001/api/categories/")
+    fetch(`${API_URL}/api/categories/`)
       .then((res) => res.json())
       .then((data) => {
         setCategories(data.categories);
@@ -36,7 +37,7 @@ const Edit = () => {
   //Get existing product
   useEffect(() => {
 
-    fetch(`http://localhost:5001/api/products/${id}`)
+    fetch(`${API_URL}/api/products/${id}`)
       .then((res) => res.json())
       .then((data) => {
 
@@ -80,7 +81,7 @@ const Edit = () => {
     try {
 
       const response = await fetch(
-        `http://localhost:5001/api/products/update/${id}`,
+        `${API_URL}/api/products/update/${id}`,
         {
           method: "PUT",
           headers: {
@@ -121,7 +122,7 @@ const Edit = () => {
     const formData = new FormData();
     formData.append("image", file);
     try {
-      const response = await fetch("http://localhost:5001/api/upload", {
+      const response = await fetch(`${API_URL}/api/upload`, {
         method: "POST",
         body: formData
       });

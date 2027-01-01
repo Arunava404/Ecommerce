@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import ThemeToggle from "./ThemeToggle";
+import { API_URL } from "./api";
 import "./Apifetch.css";
 import "./Cart.css";
 
@@ -78,7 +79,7 @@ const CartDisplay = () => {
         const user = JSON.parse(storedUser);
 
         const response = await fetch(
-          `http://localhost:5001/api/cart/${user.id}`
+          `${API_URL}/api/cart/${user.id}`
         );
 
         const data = await response.json();
@@ -112,7 +113,7 @@ const CartDisplay = () => {
       const user = JSON.parse(storedUser);
 
       const response = await fetch(
-        "http://localhost:5001/api/cart/remove",
+        `${API_URL}/api/cart/remove`,
         {
           method: "DELETE",
           headers: {
@@ -159,7 +160,7 @@ const CartDisplay = () => {
       }
 
       const response = await fetch(
-        "http://localhost:5001/api/cart/update",
+        `${API_URL}/api/cart/update`,
         {
           method: "PUT",
           headers: {

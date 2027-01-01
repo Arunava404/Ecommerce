@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import ThemeToggle from "./ThemeToggle";
+import { API_URL } from "./api";
 import "./Apifetch.css";
 
 const Loggin = () => {
@@ -20,7 +21,7 @@ const Loggin = () => {
     try {
 
       const response = await fetch(
-        "http://localhost:5001/api/auth/login",
+        `${API_URL}/api/auth/login`,
         {
           method: "POST",
 
